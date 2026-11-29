@@ -260,3 +260,20 @@ Enter current MQDs, planned Delta flight spend, and Delta Amex cards (Boost + He
 **Learned:** outcome 1 is about to turn too. Its floor goes from 0 to 1 after run 3 (Nov 29), and with no unattended queue item, only a Friday build can keep it on track. Both outcomes now hang on the same missing input.
 
 **Next:** Aneesh: add an "unattended OK" queue item before Nov 29, or outcome 1 goes behind alongside outcome 2. Still open: bench-forecast's stale "download it" README line (attended), and whether the scheduled run should get a push rule for resume_project.
+
+---
+
+## Entry #18 — 2026-11-29 (scheduled run)
+
+**Shipped:** nothing new. All 18 public portfolio repos (hub included) have hub cards, and every card has a `##` entry in `portfolio_projects.md`. Two repos were pushed this week, both already on the hub: claude-resume-pipeline (Nov 26) and skill-regression-harness (Nov 25). Neither README links a `github.io` URL. `bin/check_hub_links.sh`: 30 links, all 200. Nothing was committed to resume_project.
+
+**Assumption made unattended:** the queue still has no "unattended OK" item (#5 and the peptide batches are attended only, #6 is vetoed), so I didn't invent one. Same call as the last five empty runs. A run that ships nothing isn't a failure under the skill, so no alert went out.
+
+**Graded against plan (run 3 of 13):**
+1. New live pieces: 0 this week, 0 of 6 so far. Behind: the pace floor after 3 runs is 1. Nothing could ship, since there was no waiting repo and no unattended queue item. The floor stays 1 through run 4 and goes to 2 after run 5 (Dec 13).
+2. No empty Sundays: missed again. 0 of 3 so far. Behind, same reason as runs 1 and 2.
+3. Hub hygiene: clean. 3 of 3 so far. On track.
+
+**Learned:** nothing new about the environment. The Nov 22 entry's call held: with no unattended queue item and no Friday build, outcome 1 went behind on schedule. Two of three outcomes are now behind for the same single missing input.
+
+**Next:** Aneesh: add an "unattended OK" queue item, or one Friday build has to land before Dec 13 to keep outcome 1 within one of its floor. Still open: bench-forecast's stale "download it" README line (attended), and whether the scheduled run should get a push rule for resume_project.
