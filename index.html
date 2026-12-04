@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Aneesh Khan · Support operations and AI</title>
-<meta name="description" content="Tech Support and AI Ops Lead at iApartments. What I've built for a support team with AI and Salesforce, and the open-source tools that came out of it.">
+<title>Aneesh Khan · Open-source tools</title>
+<meta name="description" content="Open-source tools from Aneesh Khan's work in support operations and AI. What he's built for his support team is at aneeshkhan.com.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Aneesh Khan · Support operations and AI">
-<meta property="og:description" content="Tech Support and AI Ops Lead at iApartments. What I've built for a support team with AI and Salesforce, and the open-source tools that came out of it.">
+<meta property="og:title" content="Aneesh Khan · Open-source tools">
+<meta property="og:description" content="Open-source tools from Aneesh Khan's work in support operations and AI. What he's built for his support team is at aneeshkhan.com.">
 <meta property="og:url" content="https://neeshykha.github.io/portfolio/">
 <meta property="og:image" content="https://neeshykha.github.io/portfolio/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -100,60 +100,15 @@
 <div class="wrap">
 
 <header class="top">
-  <p class="kicker">Aneesh Khan · Tech Support and AI Ops Lead at iApartments · Atlanta · Ten years in support</p>
-  <h1>I run a support team across three countries and build the AI and Salesforce tools it works with.</h1>
-  <p class="lede">iApartments makes smart-apartment technology: locks, thermostats, leak sensors, and the resident app. My team supports the residents and property staff who use it. I hire, train, and coach the agents and run the team day to day. The quickest way to reach me is a message on <a href="https://www.linkedin.com/in/aneesh-khan-1820b6b5/">LinkedIn</a>.</p>
-  <h2 class="res-h">Three results from this year</h2>
-  <ul class="results"><li><a href="#routing"><b>New cases reach an agent in seconds instead of minutes</b></a> after I moved our Tier 1 team to push routing in Salesforce.</li><li><a href="#helpcenter"><b>Every public help article can now be read by our AI agent</b></a> after I rebuilt the knowledge base it answers from.</li><li><a href="#launch"><b>An AI vendor's email launch waited until it passed my tests</b></a> and the vendor took on every fix I asked for.</li></ul>
-  <nav class="jump"><a href="#work">What I've built</a><a href="#teams">How I build support teams</a><a href="#tools">Open-source tools</a></nav>
+  <p class="kicker">Aneesh Khan · Tech Support and AI Ops Lead at iApartments · Atlanta</p>
+  <h1>Open-source tools from my work in support operations and AI.</h1>
+  <p class="lede">What I've built for my support team, and how I run it, is on my site: <a href="https://aneeshkhan.com"><b>aneeshkhan.com</b></a>. The quickest way to reach me is a message on <a href="https://www.linkedin.com/in/aneesh-khan-1820b6b5/">LinkedIn</a>.</p>
 </header>
 
-<section id="work">
-  <h2>What I've built for our support team</h2>
-  <div class="stories">
-    <article class="story" id="routing">
-      <h3>Routing that doesn't wait on a person</h3>
-      <dl><dt>The problem</dt><dd>New cases waited in a shared queue until someone picked them up, and some were never owned at all.</dd>
-      <dt>What I built</dt><dd>Push routing in Salesforce Omni-Channel for the Tier 1 team, with flows that park cases and pull them back when an agent signs off.</dd>
-      <dt>What changed</dt><dd class="changed">Cases are owned from the moment they arrive, and an agent who logs off hands their open cases back to the queue.</dd>
-      <dt>How I kept it safe</dt><dd>Scripted tests and a two-agent pilot in the sandbox first, with a one-step rollback ready.</dd></dl>
-    </article>
-    <article class="story" id="helpcenter">
-      <h3>A help center the AI agent can answer from</h3>
-      <dl><dt>The problem</dt><dd>Our AI support agent could only answer from articles it could read, and many were stale or in a format it skipped.</dd>
-      <dt>What I built</dt><dd>I rebuilt the knowledge base from real cases, Jira tickets, Slack threads, and call transcripts, then restyled the public site so the agent's answer shows above search results.</dd>
-      <dt>What changed</dt><dd class="changed">The agent can read every public article, and most of the outdated ones are rewritten or retired.</dd>
-      <dt>How I kept it safe</dt><dd>Every draft approved by hand, and a one-command rollback on each release.</dd></dl>
-    </article>
-    <article class="story" id="launch">
-      <h3>An AI launch held until it passed</h3>
-      <dl><dt>The problem</dt><dd>Our AI vendor was ready to expand its agent from chat to all inbound email.</dd>
-      <dt>What I built</dt><dd>Scripted test emails from residents and property staff, graded against our escalation policy in Salesforce and in the vendor's own log.</dd>
-      <dt>What changed</dt><dd class="changed">The agent missed handoffs it should have made, so I recommended holding the launch, and the vendor took on every fix I asked for.</dd>
-      <dt>How I kept it safe</dt><dd>Test traffic only, with each result checked in both systems.</dd></dl>
-    </article>
-  </div>
-  <ul class="also"><li>A Claude workflow reviews every escalated case three times a weekday and drafts the next step. Nothing changes in Salesforce until I approve it.</li><li>Unit records in Salesforce now match our admin portal across every live community, fixed in one bulk pass with a rollback file for every write.</li><li>New Tier 1 hires train on a sandbox queue of real cases and recorded calls before they take live work.</li></ul>
-</section>
-
-<section id="teams">
-  <h2>How I've built support teams</h2>
-  <div class="jobs">
-    <div class="job"><b>Luma</b> <span class="when">2016 to 2018</span><div class="what">Mesh Wi-Fi startup, later acquired by First Alert</div><p>First support hire, before launch. Grew support to 6 in-house and 12 outsourced agents, wrote the knowledge base, and moved chat from Zendesk to Intercom.</p></div>
-    <div class="job"><b>First Alert</b> <span class="when">2018 to 2022</span><div class="what">Smoke and CO alarms and smart home</div><p>Led teams of 12 to 20 agents, moved support from Zendesk to Salesforce, QA-tested 40+ firmware releases, and trained the team that took support over after the sale.</p></div>
-    <div class="job"><b>iApartments</b> <span class="when">2023 to now</span><div class="what">Smart-apartment technology</div><p>Inherited the support team and rebuilt it around AI: a Tier 1 team in the Philippines, the Dominican Republic, and Brazil, an AI agent I helped pick and roll out, and Salesforce automation I build myself.</p></div>
-  </div>
-  <div class="again"><h3>How I'd build one again</h3><ol class="steps">
-    <li><b>Before the first support hire</b><span>An AI agent answers from the help center on day one, and someone reads what it closed every week.</span></li>
-    <li><b>The first support hire</b><span>One person owns support and the AI agent together, with a knowledge base and escalation rules written from real tickets.</span></li>
-    <li><b>A Tier 1 team</b><span>Agents in other time zones take what the AI can't, and every week someone checks what the AI actually solved.</span></li>
-  </ol></div>
-</section>
-
-<section id="tools" class="tools-head">
-  <h2>Open-source tools from this work</h2>
+<section id="tools" class="tools-head" style="margin-top:28px">
   <p class="sec-sub">sf-caseops-mcp is the read-only Salesforce connector I use every day, and hvac-export-cleaner comes from the thermostat cases my team handles. The rest are side projects built the same way. All of it is open source, and anything marked <b>Live</b> runs in your browser.</p>
 </section>
+
 
 
 <section>
