@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Aneesh Khan · Shipped tools</title>
-<meta name="description" content="Support operations leader who builds with AI. Live tools and open-source projects for deploying AI in support, and measuring whether it worked.">
+<title>Aneesh Khan · Support operations and AI</title>
+<meta name="description" content="Tech Support and AI Ops Lead at iApartments. What I've built for a support team with AI and Salesforce, and the open-source tools that came out of it.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Aneesh Khan · Shipped tools">
-<meta property="og:description" content="Support operations leader who builds with AI. Live tools and open-source projects for deploying AI in support, and measuring whether it worked.">
+<meta property="og:title" content="Aneesh Khan · Support operations and AI">
+<meta property="og:description" content="Tech Support and AI Ops Lead at iApartments. What I've built for a support team with AI and Salesforce, and the open-source tools that came out of it.">
 <meta property="og:url" content="https://neeshykha.github.io/portfolio/">
 <meta property="og:image" content="https://neeshykha.github.io/portfolio/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -54,16 +54,107 @@
   .links a:hover{text-decoration:underline}
   footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:.86rem;color:var(--ink-3);max-width:70ch}
   footer p+p{margin-top:8px}
+
+  .top{padding:52px 0 8px}
+  .kicker{font-size:.9rem;color:var(--ink-3)}
+  .top h1{font-size:2rem;margin-top:10px;max-width:24ch}
+  .jump{display:flex;gap:20px;flex-wrap:wrap;margin-top:16px;font-weight:600;font-size:.95rem}
+  .jump a{text-decoration:none}
+  .jump a:hover{text-decoration:underline}
+  .res-h{font-size:1rem;margin-top:26px;color:var(--ink-2)}
+  .results{list-style:none;margin-top:10px;display:grid;gap:10px}
+  .results li{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:var(--radius);padding:12px 16px;color:var(--ink-2)}
+  .results li a{text-decoration:none;color:var(--ink)}
+  .results li a b{font-size:1.05rem}
+  .also{margin-top:16px;padding-left:20px;color:var(--ink-2);font-size:.95rem}
+  .also li{margin-top:6px}
+  .why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+  .why div{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+  .why b{display:block;font-size:1rem}
+  .why p{font-size:.92rem;color:var(--ink-2);margin-top:4px}
+  .stories{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px;margin-top:16px}
+  .story{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+  .story h3{font-size:1.02rem;line-height:1.35}
+  .story dl{margin-top:10px;font-size:.92rem}
+  .story dt{font-size:.78rem;font-weight:600;color:var(--ink-3);margin-top:10px}
+  .story dd{color:var(--ink-2)}
+  .story dd.changed{color:var(--ink);font-weight:600}
+  .jobs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+  .job{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+  .job .when{font-size:.85rem;color:var(--ink-3)}
+  .job .what{font-size:.9rem;color:var(--ink-2)}
+  .job p{font-size:.92rem;margin-top:8px}
+  .again{margin-top:22px}
+  .again h3{font-size:1rem}
+  .steps{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:10px;counter-reset:s}
+  .steps li{border-top:3px solid var(--accent-line);padding-top:10px;counter-increment:s}
+  .steps li b{display:block;font-size:.95rem}
+  .steps li b::before{content:counter(s) ". ";color:var(--accent)}
+  .steps li span{font-size:.92rem;color:var(--ink-2)}
+  .tools-head{margin-top:64px;padding-top:28px;border-top:1px solid var(--line)}
+  .tools-head h2{font-size:1.35rem}
+  @media (max-width:760px){.why,.jobs,.steps{grid-template-columns:1fr}.top h1{font-size:1.6rem}}
 </style>
 </head>
 <body>
 <div class="wrap">
 
-<header>
-  <h1>Aneesh Khan</h1>
-  <p class="lede">I'm the Tech Support and AI Ops Lead at iApartments, a smart-apartment technology company. I run a support team spread across three countries and build AI into how it works, from the AI agent that answers residents to the Salesforce automation the team uses every day. Before that I spent six years on smart-home hardware at Luma and First Alert.</p>
-  <p class="lede">The tools below came out of that work, plus a few from outside it. Everything is open source, and anything marked <b>Live</b> runs in your browser with nothing to install. The quickest way to reach me is a message on <a href="https://www.linkedin.com/in/aneesh-khan-1820b6b5/">LinkedIn</a>.</p>
+<header class="top">
+  <p class="kicker">Aneesh Khan · Tech Support and AI Ops Lead at iApartments · Atlanta · Ten years in support</p>
+  <h1>I run a support team across three countries and build the AI and Salesforce tools it works with.</h1>
+  <p class="lede">iApartments makes smart-apartment technology: locks, thermostats, leak sensors, and the resident app. My team supports the residents and property staff who use it. I hire, train, and coach the agents and run the team day to day. The quickest way to reach me is a message on <a href="https://www.linkedin.com/in/aneesh-khan-1820b6b5/">LinkedIn</a>.</p>
+  <h2 class="res-h">Three results from this year</h2>
+  <ul class="results"><li><a href="#routing"><b>New cases reach an agent in seconds instead of minutes</b></a> after I moved our Tier 1 team to push routing in Salesforce.</li><li><a href="#helpcenter"><b>Every public help article can now be read by our AI agent</b></a> after I rebuilt the knowledge base it answers from.</li><li><a href="#launch"><b>An AI vendor's email launch waited until it passed my tests</b></a> and the vendor took on every fix I asked for.</li></ul>
+  <nav class="jump"><a href="#work">What I've built</a><a href="#teams">How I build support teams</a><a href="#tools">Open-source tools</a></nav>
 </header>
+
+<section id="work">
+  <h2>What I've built for our support team</h2>
+  <div class="stories">
+    <article class="story" id="routing">
+      <h3>Routing that doesn't wait on a person</h3>
+      <dl><dt>The problem</dt><dd>New cases waited in a shared queue until someone picked them up, and some were never owned at all.</dd>
+      <dt>What I built</dt><dd>Push routing in Salesforce Omni-Channel for the Tier 1 team, with flows that park cases and pull them back when an agent signs off.</dd>
+      <dt>What changed</dt><dd class="changed">Cases are owned from the moment they arrive, and an agent who logs off hands their open cases back to the queue.</dd>
+      <dt>How I kept it safe</dt><dd>Scripted tests and a two-agent pilot in the sandbox first, with a one-step rollback ready.</dd></dl>
+    </article>
+    <article class="story" id="helpcenter">
+      <h3>A help center the AI agent can answer from</h3>
+      <dl><dt>The problem</dt><dd>Our AI support agent could only answer from articles it could read, and many were stale or in a format it skipped.</dd>
+      <dt>What I built</dt><dd>I rebuilt the knowledge base from real cases, Jira tickets, Slack threads, and call transcripts, then restyled the public site so the agent's answer shows above search results.</dd>
+      <dt>What changed</dt><dd class="changed">The agent can read every public article, and most of the outdated ones are rewritten or retired.</dd>
+      <dt>How I kept it safe</dt><dd>Every draft approved by hand, and a one-command rollback on each release.</dd></dl>
+    </article>
+    <article class="story" id="launch">
+      <h3>An AI launch held until it passed</h3>
+      <dl><dt>The problem</dt><dd>Our AI vendor was ready to expand its agent from chat to all inbound email.</dd>
+      <dt>What I built</dt><dd>Scripted test emails from residents and property staff, graded against our escalation policy in Salesforce and in the vendor's own log.</dd>
+      <dt>What changed</dt><dd class="changed">The agent missed handoffs it should have made, so I recommended holding the launch, and the vendor took on every fix I asked for.</dd>
+      <dt>How I kept it safe</dt><dd>Test traffic only, with each result checked in both systems.</dd></dl>
+    </article>
+  </div>
+  <ul class="also"><li>A Claude workflow reviews every escalated case three times a weekday and drafts the next step. Nothing changes in Salesforce until I approve it.</li><li>Unit records in Salesforce now match our admin portal across every live community, fixed in one bulk pass with a rollback file for every write.</li><li>New Tier 1 hires train on a sandbox queue of real cases and recorded calls before they take live work.</li></ul>
+</section>
+
+<section id="teams">
+  <h2>How I've built support teams</h2>
+  <div class="jobs">
+    <div class="job"><b>Luma</b> <span class="when">2016 to 2018</span><div class="what">Mesh Wi-Fi startup, later acquired by First Alert</div><p>First support hire, before launch. Grew support to 6 in-house and 12 outsourced agents, wrote the knowledge base, and moved chat from Zendesk to Intercom.</p></div>
+    <div class="job"><b>First Alert</b> <span class="when">2018 to 2022</span><div class="what">Smoke and CO alarms and smart home</div><p>Led teams of 12 to 20 agents, moved support from Zendesk to Salesforce, QA-tested 40+ firmware releases, and trained the team that took support over after the sale.</p></div>
+    <div class="job"><b>iApartments</b> <span class="when">2023 to now</span><div class="what">Smart-apartment technology</div><p>Inherited the support team and rebuilt it around AI: a Tier 1 team in the Philippines, the Dominican Republic, and Brazil, an AI agent I helped pick and roll out, and Salesforce automation I build myself.</p></div>
+  </div>
+  <div class="again"><h3>How I'd build one again</h3><ol class="steps">
+    <li><b>Before the first support hire</b><span>An AI agent answers from the help center on day one, and someone reads what it closed every week.</span></li>
+    <li><b>The first support hire</b><span>One person owns support and the AI agent together, with a knowledge base and escalation rules written from real tickets.</span></li>
+    <li><b>A Tier 1 team</b><span>Agents in other time zones take what the AI can't, and every week someone checks what the AI actually solved.</span></li>
+  </ol></div>
+</section>
+
+<section id="tools" class="tools-head">
+  <h2>Open-source tools from this work</h2>
+  <p class="sec-sub">sf-caseops-mcp is the read-only Salesforce connector I use every day, and hvac-export-cleaner comes from the thermostat cases my team handles. The rest are side projects built the same way. All of it is open source, and anything marked <b>Live</b> runs in your browser.</p>
+</section>
+
 
 <section>
   <h2>Deploy AI, then measure whether it worked</h2>
@@ -86,7 +177,7 @@
     </article>
     <article class="card">
       <h3>agent-access-register <span class="badge live">Live</span></h3>
-      <p><span class="hook">What is each scheduled agent actually allowed to touch?</span> It reads the permission config the agents run under and each agent's instructions, then diffs both against a twelve-rule acceptable-use policy. Every capability is labeled declared or inferred. The first real run found 51 of 55 agents working from the home folder, with every credential file in reach.</p>
+      <p><span class="hook">What is each scheduled agent actually allowed to touch?</span> It reads the permission config the agents run under and each agent's instructions, then diffs both against a twelve-rule acceptable-use policy. Every capability is labeled declared or inferred. Its first run, on my own personal setup, found 51 of 55 agents working from the home folder with far more access than they needed.</p>
       <div class="links"><a href="https://neeshykha.github.io/agent-access-register/">Open the demo</a><a href="https://github.com/neeshykha/agent-access-register">Code</a></div>
     </article>
     <article class="card">

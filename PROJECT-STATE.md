@@ -58,6 +58,7 @@ Aneesh has already ruled on these. Re-proposing them wastes his time.
 
 - **scheduled-agent-detector's demo page keeps its real task IDs** (2026-09-20). Seven names on that page (`daily-job-pipeline`, `filter-domain-paste`, `habit-nagger`, `inbox-junk-sweep`, `morning-brief`, `shelf-audit`, `weekly-podcast-digest`) are exact matches to enabled tasks on this Mac, plus near-matches (`daily-garden-check`, `morning-stand-test`, `old-rainfall-report`, `weekly-people-pick`); only the files and mtimes are synthetic. Raised with him, and **his call was to leave them.** No company names, customers, or credentials are involved. Don't "scrub" this in a later run.
 - **The paused Cowork "Ship Sunday" task stays** (2026-09-20). A paused task costs nothing and there's no downside to it sitting there. Stop suggesting the deletion.
+- **The hub's top is a hand-written, work-first front page** (2026-12-04, his call). Everything above the "Open-source tools from this work" heading (header, three results, the three stories, the team timeline) is written by hand in an attended session from `~/Documents/Projects/Career/personal-site/hub-front/build_front.py`. Scheduled runs add tool cards only inside the tool sections below that heading and never edit or reorder the top. Public-copy rule for the top: no firm iApartments figures (case volume, headcount, internal tool counts), no coworker, customer, or vendor names.
 
 ## Environment facts (save future sessions the discovery cost)
 
