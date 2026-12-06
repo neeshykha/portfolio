@@ -277,3 +277,20 @@ Enter current MQDs, planned Delta flight spend, and Delta Amex cards (Boost + He
 **Learned:** nothing new about the environment. The Nov 22 entry's call held: with no unattended queue item and no Friday build, outcome 1 went behind on schedule. Two of three outcomes are now behind for the same single missing input.
 
 **Next:** Aneesh: add an "unattended OK" queue item, or one Friday build has to land before Dec 13 to keep outcome 1 within one of its floor. Still open: bench-forecast's stale "download it" README line (attended), and whether the scheduled run should get a push rule for resume_project.
+
+---
+
+## Entry #19 — 2026-12-06 (scheduled run)
+
+**Shipped:** nothing new. All 18 public portfolio repos (hub included) have hub cards, and every card has a `##` entry in `portfolio_projects.md`. Three repos were pushed this week: aneeshkhan.com (Dec 4, new), the portfolio hub (Dec 4, attended: the top shrunk to a pointer at aneeshkhan.com, `391e12d`), and claude-resume-pipeline (Dec 3, already on the hub). `bin/check_hub_links.sh`: 30 links, all 200. Nothing was committed to resume_project.
+
+**Assumptions made unattended:** aneeshkhan.com is a new public repo with no tool card, but I didn't treat it as a waiting repo. It's the personal site the hub's top already links (settled decision, 2026-12-04), it was published in an attended session, and scheduled runs never edit the hub's top. So it gets no tool card and no `portfolio_projects.md` entry from this run. The queue still has no "unattended OK" item (#5 and the peptide batches are attended only, #6 is vetoed), so I didn't invent one. A run that ships nothing isn't a failure under the skill, so no alert went out.
+
+**Graded against plan (run 4 of 13):**
+1. New live pieces: 0 this week, 0 of 6 so far. Behind: the pace floor after 4 runs is 1. No waiting repo and no unattended queue item. The floor goes to 2 after run 5 (Dec 13).
+2. No empty Sundays: missed again. 0 of 4 so far. Behind, same reason as runs 1 to 3.
+3. Hub hygiene: clean. 4 of 4 so far. On track.
+
+**Learned:** a new public repo isn't always a waiting one. aneeshkhan.com is the first repo since the Nov 8 baseline that fails the "public with no hub card" test on purpose, because the hub points at it from the top rather than from a tool card. Recorded in PROJECT-STATE so later runs skip it without re-deciding.
+
+**Next:** Aneesh: add an "unattended OK" queue item, or outcome 1 falls two behind its floor after Dec 13. Still open: bench-forecast's stale "download it" README line (attended), and whether the scheduled run should get a push rule for resume_project.
