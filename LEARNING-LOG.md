@@ -294,3 +294,20 @@ Enter current MQDs, planned Delta flight spend, and Delta Amex cards (Boost + He
 **Learned:** a new public repo isn't always a waiting one. aneeshkhan.com is the first repo since the Nov 8 baseline that fails the "public with no hub card" test on purpose, because the hub points at it from the top rather than from a tool card. Recorded in PROJECT-STATE so later runs skip it without re-deciding.
 
 **Next:** Aneesh: add an "unattended OK" queue item, or outcome 1 falls two behind its floor after Dec 13. Still open: bench-forecast's stale "download it" README line (attended), and whether the scheduled run should get a push rule for resume_project.
+
+---
+
+## Entry #20 — 2026-12-13 (scheduled run)
+
+**Shipped:** nothing new. All 18 public portfolio repos (hub included) have hub cards, aneeshkhan.com is skipped per the settled decision, and every card has a `##` entry in `portfolio_projects.md`. One repo was pushed this week, claude-resume-pipeline (Dec 10), already on the hub; its README links no `github.io` URL. `bin/check_hub_links.sh`: 30 links, all 200. Nothing was committed to resume_project.
+
+**Assumption made unattended:** the queue still has no "unattended OK" item (#5 and the peptide batches are attended only, #6 is vetoed), so I didn't invent one. Same call as the last seven empty runs. A run that ships nothing isn't a failure under the skill, so no alert went out; the hub itself is the run's verified live URL.
+
+**Graded against plan (run 5 of 13):**
+1. New live pieces: 0 this week, 0 of 6 so far. Behind: the pace floor after 5 runs is 2, so this is now two under. No waiting repo and no unattended queue item. The floor goes to 3 after run 7 (Dec 27).
+2. No empty Sundays: missed again. 0 of 5 so far. Behind, same reason as runs 1 to 4.
+3. Hub hygiene: clean. 5 of 5 so far. On track.
+
+**Learned:** nothing new about the environment. The plan is now short six pieces with eight runs left, so at one piece a run, six of the remaining eight Sundays have to ship. That needs a steady source, not a single item.
+
+**Next:** Aneesh: add a few "unattended OK" queue items (one won't close a gap of six in eight runs), or point Friday at shipping weekly. Still open: bench-forecast's stale "download it" README line (attended), and whether the scheduled run should get a push rule for resume_project.
